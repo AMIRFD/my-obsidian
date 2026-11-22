@@ -17,3 +17,5 @@ DHCP
 ARP
 
 IP=
+IOS
+**CLI**
