@@ -15,3 +15,5 @@ MAC
 DNS
 DHCP
 ARP
+
+IP=
