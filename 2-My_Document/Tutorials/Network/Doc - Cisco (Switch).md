@@ -21,7 +21,7 @@ Switch# Show IP Interface Vlan 1
 ·      نمایش IP و Subnetmask یک VLAN خاص. البته در صورتی که به Vlanی بیای IP دهید
 
 Switch# show run int vlan 1
-
+فقط کافی است که بجای ip بنویسی run همین (طبق دستور بالایی)
 ·      کدام پورت ها عضو یک Vlan خاص هستند:
 
 Switch#  Show vlan id 10
