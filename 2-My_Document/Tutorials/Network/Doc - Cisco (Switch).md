@@ -32,6 +32,10 @@ Switch#  Show vlan id 10
 Switch#  show  int vlan 10
 
 
+مبحث SSh
+چک لیست سریع در یک نگاه
+![[Pasted image 20261128194938.png]]
+
 
 
 
