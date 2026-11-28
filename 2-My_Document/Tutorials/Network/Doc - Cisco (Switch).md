@@ -10,6 +10,26 @@ name Mali
 **دستور**  int vlan 20 **باعث ایجاد یک اینترفیس مجازی لایه سه ای (**SVI**) میشود که در** show ip interface brief **قابل رویت است و جهت** IP **دادن به** Vlan **کاربرد دارد.**
 
 
+**1-1-1**   **نحوه** Monitoring **در** Vlan**ها**
+
+·      دستور Show IP interface vlan1:
+
+Switch# Show IP Interface Vlan 1
+
+نتیجه زیر در دستور show ip interface vlan 1 حاصل می‌شود:
+
+·      نمایش IP و Subnetmask یک VLAN خاص. البته در صورتی که به Vlanی بیای IP دهید
+
+Switch# show run int vlan 1
+
+·      کدام پورت ها عضو یک Vlan خاص هستند:
+
+Switch#  Show vlan id 10
+
+·      بدست آوردن قسمت Perfix یک IP یعنی /24 و...
+
+Switch#  show  int vlan 10
+
 
 
 
