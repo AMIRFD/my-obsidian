@@ -54,10 +54,12 @@
 در تنظیمات **Git Vault Sync**، اطلاعات اتصال را وارد کنید:
 
 •              **Remote URL:** نشانی HTTPS مخزن، با قالب https://github.com/نام‌کاربری/نام‌مخزن.git. از دکمهٔ **Code** در صفحهٔ مخزن، نشانی HTTPS را کپی کنید.
+مثلا:  https://github.com/AMIRFD/my-obsidian.git
 
 •              **Branch:** نام شاخهٔ مخزن؛ معمولاً main است. اگر شاخهٔ اصلی را با نام دیگری ساخته‌اید، همان نام را وارد کنید.
 
 •              **Username:** نام کاربری GitHub، نه نشانی ایمیل.
+مثلا AMIRFD
 
 •              **Personal Access Token:** توکنی که در گام قبل ساختید.
 

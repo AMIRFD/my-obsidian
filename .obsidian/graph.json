@@ -1,65 +1,22 @@
 {
   "collapse-filter": true,
   "search": "",
-  "showTags": true,
+  "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": true,
+  "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
-  "colorGroups": [
-    {
-      "query": "path:\"Project/Ai/n8n/Documenting the project\"  ",
-      "color": {
-        "a": 1,
-        "rgb": 46079
-      }
-    },
-    {
-      "query": "path:\"Project/Ai/GAPGPT/Master prompt (GapGPT)\"  ",
-      "color": {
-        "a": 1,
-        "rgb": 16769187
-      }
-    },
-    {
-      "query": "path:\"Project/Ai/GAPGPT/Money-making ideas\"  ",
-      "color": {
-        "a": 1,
-        "rgb": 11657298
-      }
-    },
-    {
-      "query": "path:Project/Ai/Animation/Woody_Lab  ",
-      "color": {
-        "a": 1,
-        "rgb": 29952
-      }
-    },
-    {
-      "query": "path:\"My_Document/Personal doc\"  ",
-      "color": {
-        "a": 1,
-        "rgb": 16777215
-      }
-    },
-    {
-      "query": "path:My_Document/Tutorials  ",
-      "color": {
-        "a": 1,
-        "rgb": 7012425
-      }
-    }
-  ],
-  "collapse-display": false,
-  "showArrow": true,
-  "textFadeMultiplier": -3,
-  "nodeSizeMultiplier": 2.30812830893803,
-  "lineSizeMultiplier": 5,
+  "collapse-color-groups": true,
+  "colorGroups": [],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
   "collapse-forces": true,
-  "centerStrength": 0.146683276237932,
-  "repelStrength": 8.11585175957646,
-  "linkStrength": 0.36094674556213,
-  "linkDistance": 500,
-  "scale": 0.2588386562181607,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.7132754626224413,
   "close": true
 }

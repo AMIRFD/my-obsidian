@@ -21,3 +21,13 @@ IOS
 **CLI**
 TCP
 UDP
+
+
+
+
+محفف های دوره prtg:
+PRTG:
+SNMP:
+OID
+MIB
+WMI
