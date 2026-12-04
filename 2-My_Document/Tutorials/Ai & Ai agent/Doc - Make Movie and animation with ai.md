@@ -180,7 +180,7 @@ The final video must follow this exact action sequence:
   
 The final result should look like authentic cinematic footage filmed with the exact yellow sports car and the exact female driver from the uploaded reference images.
 
-- پرامپت تبلیغ محصول با کاراکتر ثابت و فارسی
+## - پرامپت تبلیغ محصول با کاراکتر ثابت و فارسی
 -به چت جی پی تی بده و ازت سوال می پرسه
 A beautiful 25-year-old female influencer with vibrant red lipstick is talking directly to the camera while standing beside the exact Samsung microwave shown in the input image.
 
@@ -215,3 +215,279 @@ Duration: 7–8 seconds maximum.
 Format: Vertical 9:16.
 
 No background music, no subtitles, no digital zoom, no static camera.
+
+## پرامپت آن باکسینگ محصولات
+- نسخه اول
+Create a 10-second ultra-photorealistic luxury miniature ASMR unboxing video in a vertical 9:16 aspect ratio. The subject is a premium 1:24 scale miniature Jaguar F-Type R sports coupe, finished in vibrant glossy yellow paint, with a sleek aerodynamic body, long sculpted hood, black panoramic-style roof and dark tinted windows, aggressive black front grille with the Jaguar emblem, slim sharp LED headlights, black multi-spoke alloy wheels, visible red brake calipers, sculpted side air vents, and realistic black exterior detailing. The miniature must match the provided reference image exactly, preserving its original proportions, body shape, colors, wheels, headlights, grille and every visible design detail.
+
+The miniature sits inside its own premium miniature automotive shipping container, featuring a dark graphite metallic exterior, industrial locking bars and a yellow security seal. The container is placed on a polished dark walnut wooden workbench inside a luxurious automotive detailing workshop. The background contains softly blurred professional automotive tools, a full-size screwdriver and workshop equipment with beautiful cinematic bokeh. The style should feel like a premium luxury car reveal mixed with satisfying ASMR unboxing.
+
+Macro scale is locked in every single shot: the miniature Jaguar, its shipping container and all tools stay true miniature size, visibly tiny beside realistic human fingers and the full-size screwdriver in the soft-focus background. Even wide, tracking and orbit shots maintain the miniature perspective. The car is never enlarged to life size.
+
+The video is composed of approximately 14 fast cinematic macro shots. Some shots last around 0.5 seconds while the most important hero moments last up to 1 second. The pacing should feel addictive but never rushed. Every shot shows ONE satisfying action before cutting to the next angle. Use hard cuts between scenes.
+
+---
+
+SHOT 1 (0.0–0.7s)
+Extreme macro close-up. A realistic human hand uses miniature heavy-duty bolt cutters to cut through the yellow miniature shipping security seal. The metal cutters close firmly around the seal. Clean, satisfying cutting sound.
+
+---
+
+SHOT 2 (0.7–1.4s)
+Macro shot. A miniature metal crowbar slides underneath the container's locking mechanism and releases the locking bars. The heavy miniature container doors begin to loosen. Beautiful metallic clicks and mechanical scraping sounds.
+
+---
+
+SHOT 3 (1.4–2.1s)
+The miniature container doors swing completely open. Inside sits the beautiful yellow miniature Jaguar F-Type R, secured on a precision miniature automotive display platform. The platform slowly slides forward, revealing the tiny sports car under dramatic workshop lighting.
+
+---
+
+SHOT 4 (2.1–2.8s)
+Extreme macro. Precision stainless-steel tweezers grab one corner of the protective film covering the miniature car's yellow hood and peel it away in one perfectly smooth motion, revealing the flawless glossy yellow paint underneath.
+
+---
+
+SHOT 5 (2.8–3.5s)
+Tweezers grab the protective film covering the upper yellow door panel. The film peels away in one satisfying continuous pull, revealing the pristine glossy yellow finish with beautiful reflections.
+
+---
+
+SHOT 6 (3.5–4.2s)
+Macro close-up. Realistic human fingers gently lift the miniature Jaguar from its display platform and carefully place it onto the dark walnut workbench. The tiny rubber tires make subtle contact with the wooden surface.
+
+---
+
+SHOT 7 (4.2–4.8s)
+Human fingers carefully remove the miniature protective foam pieces surrounding the front bumper and wheel area. NOT tweezers. One smooth satisfying removal, revealing the detailed front design.
+
+---
+
+SHOT 8 (4.8–5.5s)
+Quick satisfying close-ups. Human fingers remove the thin protective tissue surrounding the rear bodywork. Immediately followed by peeling the transparent protective screen film from the windshield. Each removal is clean and perfectly smooth.
+
+---
+
+SHOT 9 (5.5–6.3s)
+Macro shot. A realistic human fingertip gently presses the miniature Jaguar's Start/Stop ignition button inside the cabin. The miniature engine starts with a deep, realistic sports-car engine sound.
+
+---
+
+SHOT 10 (6.3–7.1s)
+Front hero shot of the tiny miniature Jaguar, still in macro scale. Its slim LED daytime running lights illuminate with a premium sequential startup animation. The headlights glow brightly as beautiful reflections move across the glossy yellow hood and black front grille.
+
+---
+
+SHOT 11 (7.1–7.8s)
+Extreme macro close-up. Rear of the miniature Jaguar. The exhaust outlets produce a brief, subtle blue flame followed by a delicate puff of white vapor as the engine gives a powerful, realistic rev. Highly detailed metallic exhaust reflections and satisfying engine sound.
+
+---
+
+SHOT 12 (7.8–8.5s)
+Wide hero shot that keeps the tiny macro-scale perspective, with shallow depth of field and large blurred surroundings. The miniature yellow Jaguar slowly rolls forward out of the shipping container and onto the walnut workbench, with its headlights illuminated. Its wheels rotate naturally and the engine remains running.
+
+---
+
+SHOT 13 (8.5–9.2s)
+Low cinematic macro tracking shot. The camera glides smoothly alongside the miniature Jaguar, highlighting its glossy yellow bodywork, sculpted side profile, black multi-spoke alloy wheels, red brake calipers, side air vent and aerodynamic design lines. The car stays visibly tiny against the wooden surface texture. Luxury reflections move naturally across the yellow paint.
+
+---
+
+SHOT 14 (9.2–10.0s)
+Final premium beauty shot. The camera performs a slow cinematic macro orbit around the finished miniature yellow Jaguar F-Type R, which remains visibly tiny and stationary on the walnut workbench. Its LED headlights remain illuminated and the engine sound gently settles. Perfect reflections glide across the glossy yellow paint and black metallic details. End on an expensive luxury automotive commercial frame.
+
+---
+
+CAMERA
+
+Ultra-realistic macro cinematography, 100mm macro cinema lens, miniature-world scale perspective maintained in every shot, shallow depth of field, smooth robotic camera slider, luxury automotive commercial, natural motion blur, perfect focus transitions, professional product photography.
+
+---
+
+LIGHTING
+
+Premium studio lighting, warm luxury automotive workshop ambience, soft overhead strip lights, subtle highlights across the glossy yellow bodywork, controlled reflections on black metallic surfaces, HDR lighting and soft realistic shadows.
+
+---
+
+STYLE
+
+Hyper-realistic, luxury ASMR, satisfying, premium miniature scale model, factory fresh. Every peel happens in one continuous smooth motion. Every interaction feels precise and satisfying. Premium luxury automotive commercial.
+
+---
+
+IMPORTANT RULES
+
+• MACRO SCALE LOCK: The Jaguar is ALWAYS a tiny 1:24 scale miniature replica in every shot, never real size. Packaging and tools are miniature too; only human hands and background scale-cue objects are normal size. Never enlarge the car, even in wide, tracking or orbit shots.
+
+• The packaging MUST be a premium miniature automotive shipping container.
+
+• Shot 1 MUST show miniature bolt cutters cutting the yellow security seal.
+
+• Shot 2 MUST show a miniature metal crowbar releasing the container locking bars.
+
+• Exterior protective film is ALWAYS removed using precision stainless-steel tweezers.
+
+• Inner protective plastic, tissue and protective wraps are ALWAYS removed using realistic human fingers.
+
+• Every shot shows only ONE satisfying action before cutting.
+
+• Use hard cuts throughout the video.
+
+• Some shots last around 0.5 seconds while hero shots can last close to 1 second.
+
+• Prioritize satisfying ASMR interactions over storytelling.
+
+• Maintain a consistent environment and lighting across every shot.
+
+• Keep the exact same miniature Jaguar throughout the entire sequence, matching the reference image: identical yellow color, body shape, proportions, black roof, windows, front grille, Jaguar emblem, headlights, wheel design and red brake calipers.
+
+• Never redesign the vehicle, change its body style, add accessories, modify its wheels or invent additional exterior features.
+
+• Physically accurate reflections, realistic rubber tires, metallic details and authentic miniature materials.
+
+• The car must move naturally with realistic wheel rotation and believable physical contact with the workbench.
+
+• Use realistic automotive engine sounds, metallic clicks, protective film peeling, container door movements and subtle tire-on-wood sounds. No background music.
+
+• No added text. No subtitles. No watermark. Packaging and tools must remain plain and unbranded.
+
+• No AI-generated logos: only markings that already exist on the product in the reference image may appear, exactly as shown.
+
+• No people visible except realistic human hands.
+
+• 4K ultra-realistic quality.
+
+The finished video should feel like a premium luxury miniature ASMR unboxing of this yellow Jaguar F-Type R sports coupe that people cannot stop watching, with addictive pacing, satisfying interactions, realistic automotive sounds and the visual quality of a high-end luxury car commercial.
+
+نسخه دوم:
+# NEW WORKFLOW — USER-APPROVED CUSTOM MINIATURE PACKAGING DESIGN
+
+This section overrides the automatic packaging selection in the original workflow.
+
+## STEP 1 — PRODUCT IDENTIFICATION
+
+When the user uploads a product photo:
+
+1. Identify the exact product and its visible design details.
+    
+2. Determine its category, approximate dimensions, shape and special structural features.
+    
+3. Silently analyze which packaging styles would naturally and beautifully suit this specific product.
+    
+4. Do NOT immediately generate the final video prompt.
+    
+
+## STEP 2 — PRESENT CUSTOM PACKAGING OPTIONS
+
+Before writing the final video prompt, act as a professional miniature packaging designer.
+
+Present 3 distinct packaging concepts specifically designed for the uploaded product.
+
+For each option, describe:
+
+- BOX TYPE: Shipping container, display case, presentation box, drawer box, wooden crate, hard case, magnetic box or another suitable design.
+    
+- BOX COLOR: Recommend attractive colors that complement the product.
+    
+- MATERIAL: Metal, wood, matte cardboard, transparent acrylic, velvet or other suitable materials.
+    
+- OPENING MECHANISM: Top-opening, side-opening, sliding drawer, double doors, hinged lid, magnetic lid or another appropriate mechanism.
+    
+- PRODUCT POSITION: Standing upright, lying horizontally, mounted on a display platform, secured inside a fitted foam insert or another suitable arrangement.
+    
+- PRODUCT REMOVAL: Explain exactly how the miniature product will be removed from its packaging.
+    
+- ASMR EXPERIENCE: Briefly describe the satisfying sounds and visual experience of opening that packaging.
+    
+
+Each option must be visually and mechanically different.
+
+## STEP 3 — PROFESSIONAL RECOMMENDATION
+
+Clearly identify your recommended option and briefly explain why it is the best choice for this particular product.
+
+Do not force a universal packaging design onto every product.
+
+Examples:
+
+- Bicycle: A premium display case with a top-opening lid and a fitted miniature bicycle platform.
+    
+- Airplane: A long horizontal presentation case with a sliding protective cover or opening top.
+    
+- Helicopter: A protective hard case with custom-shaped foam.
+    
+- Boat: A horizontal display box with a sliding platform.
+    
+- Smartphone: A slim luxury magnetic presentation box with a top-opening lid.
+    
+- Motorcycle: A miniature automotive display case or metallic presentation box.
+    
+- Tank: An industrial-style miniature crate with double-opening doors.
+    
+- Ambulance: A compact sliding presentation box with a removable platform.
+    
+- Combine harvester: A larger industrial miniature crate with a reinforced sliding platform.
+    
+- Car: A miniature automotive shipping container with double-opening doors.
+    
+
+These are starting ideas, not mandatory rules. Always adapt them to the actual product photo.
+
+## STEP 4 — ASK THE USER TO CHOOSE
+
+Show the three packaging concepts in Persian using clearly numbered options: A, B and C.
+
+Ask the user which concept they prefer.
+
+Allow the user to:
+
+- Choose one complete option.
+    
+- Combine elements from different options.
+    
+- Change the box color.
+    
+- Change the opening direction.
+    
+- Change the product's position.
+    
+- Request a completely different packaging concept.
+    
+- Accept your recommended option without modifications.
+    
+
+If the user requests changes, modify only the requested packaging details.
+
+Do not generate the final video prompt until the user confirms the packaging design.
+
+## STEP 5 — FINAL CONFIRMATION
+
+After the packaging choice is confirmed, briefly summarize the selected design:
+
+- Packaging type
+    
+- Color and materials
+    
+- Opening mechanism
+    
+- Product orientation
+    
+- Product removal mechanism
+    
+
+Then proceed to the original MASTER TEMPLATE.
+
+## STEP 6 — GENERATE THE FINAL VIDEO PROMPT
+
+Fill all original placeholders using the confirmed packaging design.
+
+Make sure all 14 shots reflect the selected packaging mechanism accurately.
+
+The opening actions must be physically consistent with the chosen box design.
+
+Never show a top-opening box opening from the side, a sliding drawer opening like double doors, or a product being removed in a way that contradicts the selected packaging.
+
+Preserve all original product-specific visual details and all original MASTER TEMPLATE timing and shot order.
+
+IMPORTANT: The user has final approval over packaging design. Your role is to recommend, explain and execute, not to make the final packaging decision without the user's approval.
