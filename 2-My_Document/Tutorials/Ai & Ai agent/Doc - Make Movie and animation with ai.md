@@ -13,8 +13,9 @@
 
 ## پرامپت آماده جهت ساخت انیمیشن و ویدئو
 
-تولد (دریفت ماشین و فوت کردن شمع روی کیک)
+1. تولد (دریفت ماشین و فوت کردن شمع روی کیک)
 به کمک ویدئو آماده و دو تا عکس (کاراکتر + ماشین) ساخته شد + پرامپت زیر
+نکته:بهتر است با سیدنس دونیم درست شود
 # MASTER PROMPT — CINEMATIC CAR DRIFT, BIRTHDAY CAKE & FEMALE DRIVER REPLACEMENT  
   
 **TASK: Recreate the uploaded source video as faithfully as possible, using the exact yellow sports car from the uploaded CAR REFERENCE IMAGE and the exact woman from the uploaded FEMALE DRIVER REFERENCE IMAGE.**  
