@@ -5,9 +5,7 @@
 
 
 ## هر هوش مصنوعی برای چه چیزی خوبه
-- ساخت اینفلوئنسر = تکنیک محتوای UGC ==>>>>>>>>>>>>>>>ساخت Image با gemini و ساخت صحبت کردن به فارسی با مدل Neon داخل سایت Gemini
-
-
+-
 
 
 
@@ -182,3 +180,38 @@ The final video must follow this exact action sequence:
   
 The final result should look like authentic cinematic footage filmed with the exact yellow sports car and the exact female driver from the uploaded reference images.
 
+- پرامپت تبلیغ محصول با کاراکتر ثابت و فارسی
+-به چت جی پی تی بده و ازت سوال می پرسه
+A beautiful 25-year-old female influencer with vibrant red lipstick is talking directly to the camera while standing beside the exact Samsung microwave shown in the input image.
+
+  
+
+She speaks with high energy, excitement, confidence, and a natural friendly personality. Her facial expressions are lively, her lips move accurately in sync with the Persian dialogue, and she uses expressive but natural hand gestures while introducing the microwave.
+
+  
+
+The camera physically moves smoothly forward toward the woman throughout the video. Maintain natural body movements, realistic blinking, subtle head movements, and authentic conversational expressions.
+
+  
+
+Preserve the exact woman's identity, face, hairstyle, makeup, red lipstick, clothing, kitchen environment, and the exact Samsung microwave from the input image. Do not change the composition or redesign the product.
+
+  
+
+DOCUMENTARY REALISM, photorealistic UGC advertising style, natural kitchen lighting, realistic human motion.
+
+  
+
+EXACT PERSIAN DIALOGUE — spoken enthusiastically and naturally:
+
+  
+
+«بچه‌ها، این مایکروویو سامسونگ رو ببینین! هم ظاهرش شیکه، هم حسابی به درد آشپزخونه می‌خوره! شما هم حتماً یه نگاه بهش بندازین!»
+
+  
+
+Duration: 7–8 seconds maximum.
+
+Format: Vertical 9:16.
+
+No background music, no subtitles, no digital zoom, no static camera.
