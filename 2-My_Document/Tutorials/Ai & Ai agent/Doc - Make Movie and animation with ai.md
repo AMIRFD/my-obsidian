@@ -11,9 +11,10 @@
 
 
 
-پرامپت آماده جهت ساخت انیمیشن و ویدئو
+## پرامپت آماده جهت ساخت انیمیشن و ویدئو
 
-
+تولد (دریفت ماشین و فوت کردن شمع روی کیک)
+به کمک ویدئو آماده و دو تا عکس (کاراکتر + ماشین) ساخته شد + پرامپت زیر
 # MASTER PROMPT — CINEMATIC CAR DRIFT, BIRTHDAY CAKE & FEMALE DRIVER REPLACEMENT  
   
 **TASK: Recreate the uploaded source video as faithfully as possible, using the exact yellow sports car from the uploaded CAR REFERENCE IMAGE and the exact woman from the uploaded FEMALE DRIVER REFERENCE IMAGE.**  
@@ -179,3 +180,4 @@ The final video must follow this exact action sequence:
 **THE CANDLE-BLOWING ACTION MUST HAPPEN THROUGH THE DRIVER'S SIDE WINDOW.**  
   
 The final result should look like authentic cinematic footage filmed with the exact yellow sports car and the exact female driver from the uploaded reference images.
+
