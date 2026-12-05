@@ -485,3 +485,54 @@ Never show a top-opening box opening from the side, a sliding drawer opening lik
 Preserve all original product-specific visual details and all original MASTER TEMPLATE timing and shot order.
 
 IMPORTANT: The user has final approval over packaging design. Your role is to recommend, explain and execute, not to make the final packaging decision without the user's approval.
+
+## ساخت پوستر تبلیغاتی جمع شده بر روی زمین (چند نفر میان بازش میکنن)
+ویدئو را بده به همراه عکسی که قراره جایگزین پوستر بشه
+
+Create a photorealistic cinematic video in vertical 9:16 format.
+
+IMAGE REFERENCE
+Use the uploaded image as the exact artwork to be revealed. The uploaded image may be a flyer, advertisement, poster, photograph, product image, or other visual design.
+Use the uploaded image as the sole visual reference for the artwork. Generate the entire scene, environment, workers, and animation from scratch.
+
+SCENE AND CAMERA
+A large, rectangular, stone-paved pedestrian walkway in warm afternoon sunlight. Roads run along both sides, with trees, planters, streetlights, and pedestrian crossings at the ends. Long shadows stretch naturally across the paving.
+The camera is positioned directly overhead, looking straight down at a 90-degree angle. The shot remains completely static from beginning to end.
+In the centre of the walkway, a long, narrow, vertically aligned portion of the uploaded image is initially visible. Multiple workers are positioned in pairs along both sides, evenly spaced along its length.
+
+ACTION - THE REVEAL
+The workers walk toward the narrow central strip. They reach out, grab its edges, and immediately begin walking backward, away from the centre, pulling outward in opposite directions.
+As they walk backward, the visible artwork progressively expands sideways, revealing more of the uploaded image. The workers continue moving backward together until the entire rectangular image is revealed across the walkway.
+CRITICAL: THE WORKERS ARE REVEALING THE UPLOADED IMAGE ITSELF. THERE IS NO BLACK BLANKET, BLACK FABRIC, TARPAULIN, OR SEPARATE COVERING.
+The artwork itself must progressively become visible as the workers pull outward.
+Do not show a black surface before revealing the image. Do not show workers removing a separate covering. Do not make the image appear through a dissolve, magical transformation, or sudden pop-in.
+
+PRESERVE THE ORIGINAL IMAGE
+The final revealed artwork must match the uploaded image as closely as possible.
+Preserve its original:
+- Images and photographs.
+- Text, headlines, and typography.
+- Colours and visual elements.
+- Layout, proportions, and composition.
+- Logos, branding, contact information, and other visible details.
+If the uploaded image is a flyer, preserve its promotional content and design. If it is a photograph or another type of image, preserve its original visual details instead.
+Do not redesign, reinterpret, replace, rearrange, or invent elements in the uploaded image.
+
+REALISTIC MOVEMENT
+The workers must visibly walk toward the centre, grab the edges, and walk backward. Their legs, arms, and bodies must move naturally throughout the action.
+Their hands remain connected to the artwork's edges as they pull outward.
+The artwork expands progressively in direct synchronization with their movements. Maintain realistic human anatomy, ground contact, coordinated movement, and natural shadows.
+Avoid frozen workers, sliding bodies, unnatural limb movements, or sudden changes in position.
+
+CAMERA RESTRICTIONS
+The camera must remain completely stationary in the same straight-down overhead position.
+No zooming, panning, tilting, rotation, camera shake, or perspective changes.
+
+ENDING
+The entire uploaded image is fully revealed, stretched across the walkway, with the workers positioned around its edges.
+Hold the final composition briefly so the complete artwork is clearly visible.
+One continuous shot. Photorealistic. Natural human motion. Warm afternoon lighting. Vertical 9:16.
+
+HIGHEST PRIORITY
+The uploaded image itself must be progressively revealed as the workers walk backward and pull outward.
+No separate covering appears at any point. The uploaded image is the exact artwork being revealed, regardless of what image the user uploads.
