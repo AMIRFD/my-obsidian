@@ -6,7 +6,7 @@
 
 ## پرامپت آماده جهت ساخت انیمیشن و ویدئو
 
-1. تولد (دریفت ماشین و فوت کردن شمع روی کیک)
+## 1. تولد (دریفت ماشین و فوت کردن شمع روی کیک)
 به کمک ویدئو آماده و دو تا عکس (کاراکتر + ماشین) ساخته شد + پرامپت زیر
 نکته:بهتر است با سیدنس دونیم درست شود
 # MASTER PROMPT — CINEMATIC CAR DRIFT, BIRTHDAY CAKE & FEMALE DRIVER REPLACEMENT  
@@ -175,8 +175,13 @@ The final video must follow this exact action sequence:
   
 The final result should look like authentic cinematic footage filmed with the exact yellow sports car and the exact female driver from the uploaded reference images.
 
-## - پرامپت تبلیغ محصول با کاراکتر ثابت و فارسی
--به چت جی پی تی بده و ازت سوال می پرسه
+## - پرامپت تبلیغ محصول با کاراکتر ثابت به فارسی
+گام اول:
+به چت جی پی تی بده و ازت سوال می پرسه (جهت کاستومایز کردن) + تصویر محصول و کاراکتر شیت ثابت و اگر نیاز بود Storyboard بسازه
+نکته: متن سخنرانی را می‌توانید تغییر دهید
+گام دوم:
+پرامپت تحویل گرفته از CHATGPT را به همراه استوری بورد و عکس محصول و کاراکتر شیت بده به Gemini مدل زبانی Neon و تمام.
+
 A beautiful 25-year-old female influencer with vibrant red lipstick is talking directly to the camera while standing beside the exact Samsung microwave shown in the input image.
 
   
