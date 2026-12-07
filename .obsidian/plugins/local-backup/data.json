@@ -10,7 +10,7 @@
   "unixSavePathValue": "",
   "fileNameFormatValue": "Backup-%Y_%m_%d-%H_%M_%S",
   "intervalBackupStatus": true,
-  "backupFrequencyValue": "480",
+  "backupFrequencyValue": "5040",
   "callingArchiverStatus": false,
   "archiverTypeValue": "winRAR",
   "archiveFileTypeValue": "zip",
