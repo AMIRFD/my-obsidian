@@ -537,3 +537,6 @@ One continuous shot. Photorealistic. Natural human motion. Warm afternoon lighti
 HIGHEST PRIORITY
 The uploaded image itself must be progressively revealed as the workers walk backward and pull outward.
 No separate covering appears at any point. The uploaded image is the exact artwork being revealed, regardless of what image the user uploads.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+پرامپت Speed Ramp (Car) | اسپید رمپ
