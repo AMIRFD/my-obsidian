@@ -537,6 +537,18 @@ One continuous shot. Photorealistic. Natural human motion. Warm afternoon lighti
 HIGHEST PRIORITY
 The uploaded image itself must be progressively revealed as the workers walk backward and pull outward.
 No separate covering appears at any point. The uploaded image is the exact artwork being revealed, regardless of what image the user uploads.
---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-پرامپت Speed Ramp (Car) | اسپید رمپ
+-------
+
+
+## پرامپت Speed Ramp (Car) | اسپید رمپ
+من با Viggle درست کردم ولی در اصل با مدل genjutso در hixffild درست میشه
+ابتدا ویدئو نمونه ای که درست شده را از pintrest پیدا کن و سپس عکس محصول ملا ماشین رو از جهات مختلف بگیر و هم ویدئو (نمونه ساخته شده) و هم تصاویر ماشینت را بفرست. تمام
+Using the uploaded reference photo, generate a professional 3-view character reference sheet featuring the exact same person.
+
+The output must contain exactly three separate views arranged side by side in a clean, consistent layout:
+
+1. **Face Close-Up:** A detailed close-up portrait showing the person's face clearly from the front.
+2. **Full-Body Front View:** A head-to-toe photograph of the person standing upright, facing directly toward the camera, with a natural relaxed posture.
+3. **Full-Body Back View:** A head-to-toe photograph of the same person standing upright, with their back facing the camera, showing the rear view of their clothing and hairstyle.
+**Output:** A high-quality, photorealistic character reference sheet with exactly three views in one image.
