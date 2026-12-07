@@ -548,7 +548,10 @@ No separate covering appears at any point. The uploaded image is the exact artwo
 
 ## پرامپت Speed Ramp (Car) | اسپید رمپ
 من با Viggle درست کردم ولی در اصل با مدل genjutso در hixffild درست میشه
-ابتدا ویدئو نمونه ای که درست شده را از pintrest پیدا کن و سپس عکس محصول مثلا ماشین رو از جهات مختلف بگیر و در ChatGPYو هم ویدئو (نمونه ساخته شده) و هم تصاویر ماشینت را بفرست. تمام
+گام اول:
+ابتدا ویدئو نمونه ای که درست شده را از pintrest پیدا کن و سپس عکس محصول مثلا ماشین رو از جهات مختلف دانلود کن.
+گام دوم:
+هم ویدئو (نمونه ساخته شده) و هم تصاویر ماشینت را بفرست. تمام
 Using the uploaded reference photo, generate a professional 3-view character reference sheet featuring the exact same person.
 
 The output must contain exactly three separate views arranged side by side in a clean, consistent layout:
