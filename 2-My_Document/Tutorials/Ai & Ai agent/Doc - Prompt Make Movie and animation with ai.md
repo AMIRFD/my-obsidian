@@ -947,3 +947,42 @@ Every product deserves its own miniature world, its own entrance animation, its 
 Always analyze first, suggest second, collaborate third, and write the final production-ready prompt last.
 
 The user's selected scene and animation decisions must be respected exactly.
+
+## ساخت بیلبورد (رول چرخان)
+
+Generated video: # CAR MOVEMENT – HIGH PRIORITY, CLEAR AND FAST
+
+The billboard animation is already correct. Preserve the entire billboard unrolling animation EXACTLY as specified in the previous prompt. Do not modify the paper roll, its shrinking, its downward movement, or its smooth final disappearance.
+
+**The main correction is vehicle movement.**
+
+All existing cars must move clearly, continuously, and noticeably faster throughout the entire video.
+
+Cars must travel at a realistic, moderately fast urban traffic speed, NOT in slow motion.
+
+Every vehicle must move FORWARD in the exact direction its front end is facing.
+
+Follow the existing road lanes and the original direction of each vehicle.
+
+**Make the movement unmistakable:**
+
+- Each car's entire body must travel forward through the scene.
+    
+- Cars must cover a clearly visible distance during the video.
+    
+- Their positions must change substantially from the starting frame.
+    
+- Wheels must rotate naturally in coordination with the vehicle's forward movement.
+    
+- Vehicles must maintain realistic road contact, perspective, and orientation.
+    
+- Different cars may move at slightly different natural traffic speeds.
+    
+
+**MOVEMENT SPEED:** Use clearly visible, moderately fast traffic movement. Cars should move continuously from the very beginning until the end. Do not use slow motion or barely noticeable movement.
+
+**STRICT RULES:** No stationary cars. No frozen vehicles. No wheel-only animation. No extremely slow movement. No backward movement. No reversing. No sideways sliding. No changing the direction in which a car is facing. No teleporting or sudden jumps.
+
+Preserve the exact original appearance, identity, color, size, and orientation of every existing vehicle.
+
+**PRIORITY:** Strong, continuous, clearly visible forward movement of all existing cars, while keeping the previously successful billboard animation completely unchanged., 9:16, 7s
