@@ -1153,7 +1153,7 @@ Preserve the exact original appearance, identity, color, size, and orientation o
 گام اول: ساخت نمای بتنی از ساختمان
 تصویر نهایی ساختمان را به ChatGPT بده و سپس پرامپت زیر را بده
 Transform the uploaded building into a completely plain, unfinished gray concrete structure. Preserve the original architecture, proportions, and camera angle.Remove all signs, logos, text, paint, glass doors, windows, purple frames, awnings, decorative lights, furniture, and plants.Make the walls raw, unpainted concrete with realistic textures. The shop entrance must be completely empty, open, and dark.Keep the sidewalk, curb, and street visible. Maintain natural daylight, realistic shadows, and photorealistic details.Output: Vertical 9:16, 1080×1920. No architectural redesign.
-
+'hl n'
  گام دوم: یک عکس از خیابان بسازید برای این کار از ChatGPT کمک بگیرید
 داخل فیلم ساز، فریم اول را عکس ساخته شده خیابان و فریم آخر را نمای بتنی تو خالی ساختمان را بدهید
 
