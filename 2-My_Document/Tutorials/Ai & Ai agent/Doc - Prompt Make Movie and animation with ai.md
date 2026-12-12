@@ -1147,3 +1147,134 @@ Follow the existing road lanes and the original direction of each vehicle.
 Preserve the exact original appearance, identity, color, size, and orientation of every existing vehicle.
 
 **PRIORITY:** Strong, continuous, clearly visible forward movement of all existing cars, while keeping the previously successful billboard animation completely unchanged., 9:16, 7s
+
+
+## تبلیغ ساخت و ساز یک فروشگاه
+گام اول: ساخت نمای بتنی از ساختمان
+
+
+ گام دوم: یک عکس از خیابان بسازید برای این کار از ChatGPT کمک بگیرید
+داخل فیلم ساز، فریم اول را عکس ساخته شده خیابان و فریم آخر را نمای بتنی تو خالی ساختمان را بدهید
+
+  مسیر حرکت دوربین را به‌صورت یک حرکت پیوسته طراحی می‌کنیم: دوربین در امتداد خیابان با سرعت زیاد جلو می‌رود، به سمت راست خیابان منحرف می‌شود، یک چرخش نرم به راست انجام می‌دهد و در نهایت روبه‌روی مغازه بتنی خالی متوقف می‌شود.
+
+این نسخه را برای **Gemini Veo 3.1 یا مدل ویدیویی مورد استفاده‌ات** آماده کردم.
+
+## **SHOT 01 — FAST STREET FLY-THROUGH & RIGHT TURN**
+
+5 seconds
+
+Vertical 9:16
+
+# MASTER PROMPT – SHOT 01
+
+# CINEMATIC STREET FLY-THROUGH AND RIGHT-HAND TURN
+
+# EXACT DURATION: 5 SECONDS
+
+Create an ultra-realistic cinematic continuous camera movement using the uploaded street photograph and unfinished bakery photograph as visual references.
+
+VIDEO FORMAT:
+
+- Exactly 5 seconds.
+    
+- Vertical 9:16.
+    
+- 1080x1920.
+    
+- Photorealistic cinematic quality.
+    
+- One continuous uninterrupted camera movement.
+    
+
+REFERENCE IMAGES:  
+IMAGE 1: The uploaded street photograph. Use it as the exact environmental and road-layout reference.  
+IMAGE 2: The unfinished gray concrete bakery storefront. Use it as the exact destination reference.
+
+CAMERA MOVEMENT AND TIMING:
+
+0.0–1.8 SECONDS — HIGH-SPEED FORWARD FLIGHT
+
+The camera rapidly advances along the center of the exact street shown in Image 1.
+
+Simulate a professional FPV cinematic drone flying forward at approximately car-roof height, maintaining a smooth trajectory above the roadway.
+
+The road markings, parked vehicles, trees, streetlights and buildings pass naturally on both sides.
+
+Create strong realistic parallax and directional motion blur on nearby objects while keeping the central forward view visually readable.
+
+1.8–2.8 SECONDS — DECELERATION AND RIGHTWARD APPROACH
+
+The camera gradually reduces its forward speed.
+
+It begins moving toward the RIGHT side of the street, approaching the right-hand sidewalk and the location of the unfinished bakery.
+
+The forward movement transitions smoothly into a controlled rightward trajectory.
+
+2.8–4.0 SECONDS — CINEMATIC RIGHT TURN
+
+The camera executes a smooth, elegant 90-degree RIGHT turn toward the bakery.
+
+This must be a genuine three-dimensional camera movement, combining forward motion, rightward translation and natural camera yaw.
+
+The bakery facade progressively enters the center of the frame.
+
+The camera must physically approach the storefront rather than simply zooming into it.
+
+4.0–5.0 SECONDS — FINAL FRONTAL COMPOSITION
+
+The camera finishes its right turn and settles directly in front of the unfinished bakery.
+
+It gradually comes to a complete stop.
+
+The final composition must closely match IMAGE 2:
+
+- Exact curved concrete facade.
+    
+- Exact architectural proportions.
+    
+- Same dark empty window and entrance openings.
+    
+- Same sidewalk and curb.
+    
+- Same surrounding environment.
+    
+- Same natural daylight and shadows.
+    
+
+THE STOREFRONT MUST REMAIN COMPLETELY UNFINISHED:  
+Raw gray concrete.  
+No plaster.  
+No wooden frames.  
+No glass.  
+No windows.  
+No entrance door.  
+No shelves.  
+No bread.  
+No decorations.  
+No signs or logos.
+
+ABSOLUTE CAMERA RULES:  
+One continuous take.  
+No cuts.  
+No transitions.  
+No teleportation.  
+No artificial digital zoom.  
+No sudden rotation.  
+No camera shake.  
+No architectural deformation.
+
+ENVIRONMENT:  
+Preserve the original street atmosphere, realistic urban buildings, trees, parked vehicles and natural daylight.  
+Do not invent a different street or an unrelated building.
+
+AUDIO:  
+Realistic rushing wind, subtle urban traffic ambience and smooth cinematic air movement during the right turn.  
+No music.  
+No narration.  
+No dialogue.
+
+FINAL FRAME:  
+A perfectly stable, straight-on view of the completely empty unfinished concrete bakery, ready for the next construction sequence.
+
+## **تنظیم اتصال به شات بعدی**
