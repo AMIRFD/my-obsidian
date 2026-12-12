@@ -1153,8 +1153,13 @@ Preserve the exact original appearance, identity, color, size, and orientation o
 گام اول: ساخت نمای بتنی از ساختمان
 تصویر نهایی ساختمان را به ChatGPT بده و سپس پرامپت زیر را بده
 Transform the uploaded building into a completely plain, unfinished gray concrete structure. Preserve the original architecture, proportions, and camera angle.Remove all signs, logos, text, paint, glass doors, windows, purple frames, awnings, decorative lights, furniture, and plants.Make the walls raw, unpainted concrete with realistic textures. The shop entrance must be completely empty, open, and dark.Keep the sidewalk, curb, and street visible. Maintain natural daylight, realistic shadows, and photorealistic details.Output: Vertical 9:16, 1080×1920. No architectural redesign.
-'hl n'
- گام دوم: یک عکس از خیابان بسازید برای این کار از ChatGPT کمک بگیرید
+گام دوم: داخل ویدئو ساز مثل Viggle عکس بتنی را در فریم اول و عکس نهایی ساختمان را در فریم دوم قرار داده به همراه پرامپت زیر:
+Exactly 10s, photorealistic. Static camera, same angle and framing as the attached photo. The building and sidewalk stay unchanged; only the shop front builds itself. 0–1.5s: A bare grey ground floor: plain concrete wall, empty dark openings, nothing outside. 1.5–8.5s: The storefront assembles piece by piece, each element flying in and clicking into place: colored wall panels, new frames and glass, big sign, its 3D letters and logo dropping in one by one and lighting up, window stickers and drawings, awning, lamps, chairs and planters. 8.5–10s: Final frame matches the photo exactly, same sign, colors and details. No morphing, no people. Sound: Whooshes, clicks, soft thuds, sign hum, no music
+
+
+
+ گام سوم: میخوایم صحنه ابتدایی با گذر از خیابان شروع بشه و برسه به نمای بتنی ساختمان
+ برای این کار یک عکس از خیابان بسازید برای این کار از ChatGPT کمک بگیرید
 داخل فیلم ساز، فریم اول را عکس ساخته شده خیابان و فریم آخر را نمای بتنی تو خالی ساختمان را بدهید
 
   مسیر حرکت دوربین را به‌صورت یک حرکت پیوسته طراحی می‌کنیم: دوربین در امتداد خیابان با سرعت زیاد جلو می‌رود، به سمت راست خیابان منحرف می‌شود، یک چرخش نرم به راست انجام می‌دهد و در نهایت روبه‌روی مغازه بتنی خالی متوقف می‌شود.
